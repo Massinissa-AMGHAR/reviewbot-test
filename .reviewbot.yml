@@ -1,0 +1,5 @@
+analyses:
+  junit: false
+  jacoco: false
+exclude:
+  - src/main/java/generated
